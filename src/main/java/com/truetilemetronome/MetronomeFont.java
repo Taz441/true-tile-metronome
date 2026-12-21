@@ -1,15 +1,11 @@
 package com.truetilemetronome;
 
 import java.awt.Font;
-import lombok.Getter;
-import lombok.RequiredArgsConstructor;
 
 /**
  * Font families offered in the config. The Java logical fonts are guaranteed to exist on every
  * system; CUSTOM lets the user type the name of any installed font.
  */
-@Getter
-@RequiredArgsConstructor
 public enum MetronomeFont
 {
 	RUNESCAPE("RuneScape", null),
@@ -24,6 +20,22 @@ public enum MetronomeFont
 	 * Java font family name, or null for fonts that are resolved some other way.
 	 */
 	private final String familyName;
+
+	MetronomeFont(String displayName, String familyName)
+	{
+		this.displayName = displayName;
+		this.familyName = familyName;
+	}
+
+	public String getDisplayName()
+	{
+		return displayName;
+	}
+
+	public String getFamilyName()
+	{
+		return familyName;
+	}
 
 	@Override
 	public String toString()
