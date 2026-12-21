@@ -34,7 +34,7 @@ public interface TrueTileMetronomeConfig extends Config
 	@ConfigItem(
 		keyName = "cycleLength",
 		name = "Cycle length",
-		description = "How many ticks to count before the counter loops (e.g. 4 for a 4-tick rhythm).",
+		description = "How many ticks to count before the counter loops",
 		section = metronomeSection,
 		position = 0
 	)
@@ -48,7 +48,7 @@ public interface TrueTileMetronomeConfig extends Config
 	@ConfigItem(
 		keyName = "resetHotkey",
 		name = "Reset hotkey",
-		description = "Press to restart the cycle on the current tick, so you can sync it to your own rhythm.",
+		description = "Press to restart the cycle on the current tick",
 		section = metronomeSection,
 		position = 1
 	)
@@ -60,7 +60,7 @@ public interface TrueTileMetronomeConfig extends Config
 	@ConfigItem(
 		keyName = "countDown",
 		name = "Count down",
-		description = "Count down from the cycle length to 1 instead of up from 1.",
+		description = "Count down from the cycle length to 1",
 		section = metronomeSection,
 		position = 2
 	)
@@ -72,7 +72,7 @@ public interface TrueTileMetronomeConfig extends Config
 	@ConfigItem(
 		keyName = "highlightTick",
 		name = "Highlighted tick",
-		description = "Which number is drawn in the highlight color, like a metronome's downbeat. Set to 0 to disable.",
+		description = "Which number is drawn in the highlight color, set to 0 to disable",
 		section = metronomeSection,
 		position = 3
 	)
@@ -87,7 +87,7 @@ public interface TrueTileMetronomeConfig extends Config
 	@ConfigItem(
 		keyName = "fontFamily",
 		name = "Font",
-		description = "Font used for the tick number. Choose Custom to use any font installed on your system.",
+		description = "Font used for the tick counter",
 		section = fontSection,
 		position = 0
 	)
@@ -99,8 +99,7 @@ public interface TrueTileMetronomeConfig extends Config
 	@ConfigItem(
 		keyName = "customFontName",
 		name = "Custom font name",
-		description = "Name of an installed font, e.g. Arial or Impact. Only used when Font is set to Custom. "
-			+ "Falls back to a default font if it isn't installed.",
+		description = "Name of an installed font, e.g. Arial or Impact, only used when Font is set to Custom",
 		section = fontSection,
 		position = 1
 	)
@@ -112,7 +111,7 @@ public interface TrueTileMetronomeConfig extends Config
 	@ConfigItem(
 		keyName = "fontSize",
 		name = "Size",
-		description = "Size of the tick number. The RuneScape font looks sharpest at 16 and multiples of 16.",
+		description = "Size of the tick number",
 		section = fontSection,
 		position = 2
 	)
@@ -125,7 +124,6 @@ public interface TrueTileMetronomeConfig extends Config
 	@ConfigItem(
 		keyName = "fontBold",
 		name = "Bold",
-		description = "Draw the number in bold.",
 		section = fontSection,
 		position = 3
 	)
@@ -137,7 +135,6 @@ public interface TrueTileMetronomeConfig extends Config
 	@ConfigItem(
 		keyName = "fontItalic",
 		name = "Italic",
-		description = "Draw the number in italics.",
 		section = fontSection,
 		position = 4
 	)
@@ -150,7 +147,7 @@ public interface TrueTileMetronomeConfig extends Config
 	@ConfigItem(
 		keyName = "textColor",
 		name = "Text color",
-		description = "Color of the tick number.",
+		description = "Color of the tick counter",
 		section = fontSection,
 		position = 5
 	)
@@ -163,7 +160,7 @@ public interface TrueTileMetronomeConfig extends Config
 	@ConfigItem(
 		keyName = "highlightColor",
 		name = "Highlight color",
-		description = "Color of the number on the highlighted tick.",
+		description = "Color of the number on the highlighted tick",
 		section = fontSection,
 		position = 6
 	)
@@ -175,7 +172,7 @@ public interface TrueTileMetronomeConfig extends Config
 	@ConfigItem(
 		keyName = "textShadow",
 		name = "Text shadow",
-		description = "Draw a black shadow behind the number so it stays readable on any background.",
+		description = "Shadow behind the tick counter to make it more easily readable",
 		section = fontSection,
 		position = 7
 	)
@@ -187,7 +184,7 @@ public interface TrueTileMetronomeConfig extends Config
 	@ConfigItem(
 		keyName = "heightOffset",
 		name = "Height offset",
-		description = "Raise (positive) or lower (negative) the number relative to the ground of your tile.",
+		description = "Change the position of the number on your true tile",
 		section = fontSection,
 		position = 8
 	)
