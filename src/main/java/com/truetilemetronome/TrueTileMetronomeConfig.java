@@ -124,6 +124,7 @@ public interface TrueTileMetronomeConfig extends Config
 	@ConfigItem(
 		keyName = "fontBold",
 		name = "Bold",
+		description = "Bold"
 		section = fontSection,
 		position = 3
 	)
@@ -135,6 +136,7 @@ public interface TrueTileMetronomeConfig extends Config
 	@ConfigItem(
 		keyName = "fontItalic",
 		name = "Italic",
+		description ="Italic"
 		section = fontSection,
 		position = 4
 	)
